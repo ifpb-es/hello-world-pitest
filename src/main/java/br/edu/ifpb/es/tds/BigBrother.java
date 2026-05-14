@@ -58,10 +58,6 @@ public class BigBrother {
             }
         }
 
-        if (biggestValue == 0) {
-            throw new IllegalStateException("Brothers sem votos ainda!");
-        }
-
         if (!unico) {
             throw new IllegalStateException("Brothers empatados, reabra a votação!");
         }
